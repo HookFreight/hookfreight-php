@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace HookFreight;
+namespace Hookfreight;
 
-use HookFreight\Services\AppsService;
-use HookFreight\Services\DeliveriesService;
-use HookFreight\Services\EndpointsService;
-use HookFreight\Services\EventsService;
+use Hookfreight\Services\AppsService;
+use Hookfreight\Services\DeliveriesService;
+use Hookfreight\Services\EndpointsService;
+use Hookfreight\Services\EventsService;
 
-final class HookFreight
+final class Hookfreight
 {
     public AppsService $apps;
     public EndpointsService $endpoints;

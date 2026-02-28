@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace HookFreight\Exceptions;
+namespace Hookfreight\Exceptions;
 
 class PermissionException extends APIException
 {

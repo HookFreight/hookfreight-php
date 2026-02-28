@@ -2,8 +2,8 @@
 
 declare(strict_types=1);
 
-namespace HookFreight\Exceptions;
+namespace Hookfreight\Exceptions;
 
-class ConnectionException extends HookFreightException
+class ConnectionException extends HookfreightException
 {
 }

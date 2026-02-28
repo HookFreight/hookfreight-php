@@ -1,11 +1,11 @@
 {
   "name": "hookfreight/hookfreight",
-  "description": "Official PHP SDK for HookFreight",
+  "description": "Official PHP SDK for Hookfreight",
   "type": "library",
   "license": "Apache-2.0",
   "authors": [
     {
-      "name": "HookFreight",
+      "name": "Hookfreight",
       "email": "support@hookfreight.com"
     }
   ],
@@ -16,7 +16,7 @@
   },
   "autoload": {
     "psr-4": {
-      "HookFreight\\": "src/"
+      "Hookfreight\\": "src/"
     }
   },
   "minimum-stability": "stable"

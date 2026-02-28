@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace HookFreight\Exceptions;
+namespace Hookfreight\Exceptions;
 
 use RuntimeException;
 
-class HookFreightException extends RuntimeException
+class HookfreightException extends RuntimeException
 {
 }

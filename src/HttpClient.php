@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace HookFreight;
+namespace Hookfreight;
 
-use HookFreight\Exceptions\APIException;
-use HookFreight\Exceptions\AuthenticationException;
-use HookFreight\Exceptions\ConnectionException;
-use HookFreight\Exceptions\NotFoundException;
-use HookFreight\Exceptions\PermissionException;
-use HookFreight\Exceptions\ValidationException;
+use Hookfreight\Exceptions\APIException;
+use Hookfreight\Exceptions\AuthenticationException;
+use Hookfreight\Exceptions\ConnectionException;
+use Hookfreight\Exceptions\NotFoundException;
+use Hookfreight\Exceptions\PermissionException;
+use Hookfreight\Exceptions\ValidationException;
 
 final class HttpClient
 {

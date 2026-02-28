@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace HookFreight\Services;
+namespace Hookfreight\Services;
 
-use HookFreight\HttpClient;
-use HookFreight\Pagination;
+use Hookfreight\HttpClient;
+use Hookfreight\Pagination;
 
 final class EndpointsService
 {
